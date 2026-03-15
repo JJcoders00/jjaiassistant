@@ -1,3 +1,4 @@
+require("dotenv").config();
 import express from 'express';
 import Groq from 'groq-sdk';
 import { readFileSync } from 'fs';
